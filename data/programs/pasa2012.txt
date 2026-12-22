@@ -1,0 +1,14 @@
+# PASA 2012 (10th PASA), held with ARCS 2012
+# source: https://dblp.org/db/conf/arcs/arcs2012w.html; https://dblp.org/rec/conf/arcs/NeuhauserZ11a; https://dblp.org/rec/conf/arcs/Sobe11; https://dblp.org/rec/conf/arcs/SchieleBTMM11; https://dblp.org/rec/conf/arcs/SchoenwetterSF11; https://dblp.org/rec/conf/arcs/HilbrichM11; https://dblp.org/rec/conf/arcs/AjwaniBMV11; https://dblp.org/rec/conf/arcs/RiessSW11; https://dblp.org/rec/conf/arcs/KesslerH11 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Jörg Keller {Jörg Keller Dblpkxjorgkellerb} [organizer]; Rolf Wanka {Rolf Wanka Dblpwxrolfwanka} [organizer]
+@session Papers | 
+Resilient data encoding for fault-prone signal transmission in parallelized signed-digit based arithmetic | David Neuhäuser {David Neuhäuser Dblpjexbbaae}; Eberhard Zehendner {Eberhard Zehendner Dblpzxezehendner}
+Parallel coding for storage systems - An OpenMP and OpenCL capable framework | Peter Sobe {Peter Sobe Dblpcixbcej}
+Parallelization Strategies to Speed-Up Computations for Terrain Analysis on Multi-Core Processors | Steffen Schiele {Steffen Schiele Dblpdhxbbaae}; Holger Blaar {Holger Blaar Dblpjixgjdd}; Detlef Thürkow {Detlef Thürkow Dblpehxbbaae}; Markus Möller {Markus Möller Dblpecxdgbf}; Matthias Müller-Hannemann {Matthias Müller-Hannemann Dblpdhxfahg}
+A Speed-Up Study for a Parallelized White Light Interferometry Preprocessing Algorithm on a Virtual Embedded Multiprocessor System | Dominik Schoenwetter {Dominik Schoenwetter Dblpbggxejhi}; Max Schneider {Max Schneider Dblpbdxhfaf}; Dietmar Fey {Dietmar Fey Dblpajxehch}
+Achieving scalability for job centric monitoring in a distributed infrastructure | Marcus Hilbrich {Marcus Hilbrich Dblpfbxbafad}; Ralph Müller-Pfefferkorn {Ralph Müller-Pfefferkorn Dblpcdxccfa}
+I/O-efficient approximation of graph diameters by parallel cluster growing - a first experimental study | Deepak Ajwani {Deepak Ajwani Dblpcexchbc}; Andreas Beckmann {Andreas Beckmann Dblpadxfeah}; Ulrich Meyer {Ulrich Meyer Dblpmxulrichmeyeryb}; David Veith {David Veith Dblpddxbbaae}
+The Spectral Relation between the Cube-Connected Cycles and the Shuffle-Exchange Network | Christian Riess {Christian Riess Dblpcbxibai}; Volker Strehl {Volker Strehl Dblpjhxgcj}; Rolf Wanka {Rolf Wanka Dblpwxrolfwanka}
+Flexible Scheduling and Thread Allocation for Synchronous Parallel Tasks | Christoph W. Kessler {Christoph W. Kessler Dblpkxchristophwkessler}; Erik Hansson {Erik Hansson Dblpihxjjjf}

@@ -1,0 +1,15 @@
+# PASA 2014 (11th PASA), held with ARCS 2014
+# source: https://ieeexplore.ieee.org/xpl/conhome/6775070/proceeding; https://dblp.org/rec/conf/arcs/Westhoff14; https://dblp.org/rec/conf/arcs/HofmannTHW14; https://dblp.org/rec/conf/arcs/ZgerasBK14; https://dblp.org/rec/conf/arcs/HanssonAKF14; https://dblp.org/rec/conf/arcs/FleigMK14; https://dblp.org/rec/conf/arcs/FlehmigFM14; https://dblp.org/rec/conf/arcs/SobeS14; https://dblp.org/rec/conf/arcs/ChristgauSSHBW14; https://dblp.org/rec/conf/arcs/NowakBK14; https://dblp.org/rec/conf/arcs/Doering14; https://dblp.org/rec/conf/arcs/Nowak14 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Hybrid parallelization of a seeded region growing segmentation of brain images for a GPU cluster | Anna M. Westhoff {Anna M. Westhoff Dblpbedxeihe}
+Performance Engineering for a Medical Imaging Application on the Intel Xeon Phi Accelerator | Johannes Hofmann {Johannes Hofmann Dblpbbhxiifbyb}; Jan Treibig {Jan Treibig Dblpbgdxcbij}; Georg Hager {Georg Hager Dblpidxgcac}; Gerhard Wellein {Gerhard Wellein Dblpaaxdhba}
+PBA2CUDA - A Framework for Parallelizing Population Based Algorithms Using CUDA | Ioannis Zgeras {Ioannis Zgeras Dblpicxihcf}; Jürgen Brehm {Jürgen Brehm Dblpffxfhdc}; Michael Knoppik {Michael Knoppik Dblpbedxeibi}
+A Quantitative Comparison of PRAM based Emulated Shared Memory Architectures to Current Multicore CPUs and GPUs | Erik Hansson {Erik Hansson Dblpihxjjjf}; Erik Alnervik {Erik Alnervik Dblpbedxeiga}; Christoph W. Keßler {Christoph W. Kessler Dblpkxchristophwkessler}; Martti Forsell {Martti Forsell Dblpdbxccjg}
+Evaluation of Adaptive Memory Management Techniques on the Tilera TILE-Gx Platform | Tobias Fleig {Tobias Fleig Dblpbedxeiee}; Oliver Mattes {Oliver Mattes Dblpdaxggge}; Wolfgang Karl {Wolfgang Karl Dblpfcxghbh}
+ScaFES: An Open-Source Framework for Explicit Solvers Combining High-Scalability with User-Friendliness | Martin Flehmig {Martin Flehmig Dblpbedxeigf}; Kim Feldhoff {Kim Feldhoff Dblphhxbbbee}; Ulf Markwardt {Ulf Markwardt Dblphjxjdhe}
+A Perfomance Study of Parallel Cauchy Reed/Solomon Coding | Peter Sobe {Peter Sobe Dblpcixbcej}; Peter Schumann {Peter Schumann Dblpbedxeief}
+A comparison of CUDA and OpenACC: Accelerating the Tsunami Simulation EasyWave | Steffen Christgau {Steffen Christgau Dblpefxbabac}; Johannes Spazier {Johannes Spazier Dblphdxihgj}; Bettina Schnor {Bettina Schnor Dblpbfxecjf}; Martin Hammitzsch {Martin Hammitzsch Dblpjdxbbeic}; Andrey Y. Babeyko {Andrey Y. Babeyko Dblpbedxeieg}; Joachim Waechter {Joachim Waechter Dblpbedxeica}
+An Architecture Framework for Porting Applications to FPGAs | Fabian Nowak {Fabian Nowak Dblpedxgjfa}; Michael Bromberger {Michael Bromberger Dblpbdexcjif}; Wolfgang Karl {Wolfgang Karl Dblpfcxghbh}
+Experimental Generation of Configurable Circuits for Rotationally Symmetric Functions | Andreas C. Döring {Andreas C. Döring Dblpgcxgagc}
+Evaluating the Energy Efficiency of Reconfigurable Computing Toward Heterogeneous Multi-Core Computing | Fabian Nowak {Fabian Nowak Dblpedxgjfa}

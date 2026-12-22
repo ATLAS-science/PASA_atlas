@@ -1,0 +1,21 @@
+# PASA 2008 (9th PASA), held with ARCS 2008
+# source: https://dblp.org/db/conf/arcs/pasa2008.html; https://dblp.org/rec/conf/arcs/AttigH08; https://dblp.org/rec/conf/arcs/Roblitz08; https://dblp.org/rec/conf/arcs/KwemouWTKKK08; https://dblp.org/rec/conf/arcs/GradlR08; https://dblp.org/rec/conf/arcs/HofmannW08; https://dblp.org/rec/conf/arcs/NowakBK08; https://dblp.org/rec/conf/arcs/SchindewolfTKC08; https://dblp.org/rec/conf/arcs/KowarzW08; https://dblp.org/rec/conf/arcs/EdigerHH08; https://dblp.org/rec/conf/arcs/KellerKKH08; https://dblp.org/rec/conf/arcs/SchneiderHWMR08 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Wolfgang E. Nagel {Wolfgang E. Nagel Dblpggxeabd} [organizer]; Rolf Hoffmann {Rolf Hoffmann Dblpfdxggg} [organizer]
+@session Invited talk | 
+@invited Towards PetaFlops Computing with IBM Blue Gene | Norbert Attig {Norbert Attig Dblpagxehdg}; Friedel Hossfeld {Friedel Hossfeld Dblpccxjji}
+@session GRID and Parallel Computing | 
+Specifying and Processing Co-Reservations in the Grid | Thomas Röblitz {Thomas Röblitz Dblphdxbdcb}
+Grid Virtualization Engine: Providing Virtual Resources for Grid Infrastructure | Emeric Kwemou {Emeric Kwemou Dblpcixebhd}; Lizhe Wang {Lizhe Wang Dblpwxlizhewang}; Jie Tao {Jie Tao Dblpagxcjcgyb}; Marcel Kunze {Marcel Kunze Dblpdbxfcdg}; David Kramer {David Kramer Dblpfaxgbdf}; Wolfgang Karl {Wolfgang Karl Dblpfcxghbh}
+High Performance Multigrid on Current Large Scale Parallel Computers | Tobias Gradl {Tobias Gradl Dblpcbxhaeb}; Ulrich Rüde {Ulrich Rüde Dblphfxcjci}
+@session Parallel Computing Systems | 
+SDVMR: A Scalable Firmware for FPGA-based Multi-Core Systems-on-Chip | Andreas Hofmann {Andreas Hofmann Dblpdixb}; Klaus Waldschmidt {Klaus Waldschmidt Dblpcixbabg}
+Adaptive Cache Infrastructure: Supporting Dynamic Program Changes following Dynamic Program Behavior | Fabian Nowak {Fabian Nowak Dblpedxgjfa}; Rainer Buchty {Rainer Buchty Dblpfbxgegd}; Wolfgang Karl {Wolfgang Karl Dblpfcxghbh}
+A Generic Tool Supporting Cache Designs and Optimisation on Shared Memory Systems | Martin Schindewolf {Martin Schindewolf Dblpchxgbjh}; Jie Tao {Jie Tao Dblpagxcjcgyb}; Wolfgang Karl {Wolfgang Karl Dblpfcxghbh}; Marcelo Cintra {Marcelo Cintra Dblphdxfeha}
+@session Computation in Parallel | 
+Parallel Derivative Computation using ADOL-C | Andreas Kowarz {Andreas Kowarz Dblphdxeiag}; Andrea Walther {Andrea Walther Dblphaxfjc}
+How Efficient are Creatures with Time-shuffled Behaviors? | Patrick Ediger {Patrick Ediger Dblpghxgcha}; Rolf Hoffmann {Rolf Hoffmann Dblpfdxggg}; Mathias Halbach {Mathias Halbach Dblpedxcgch}
+@session Applications for the Cell Broadband Engine | 
+Hybrid Parallel Sort on the Cell Processor | Jörg Keller {Jörg Keller Dblpkxjorgkellerb}; Christoph W. Kessler {Christoph W. Kessler Dblpkxchristophwkessler}; Kalle König {Kalle König Dblpdfxfcge}; Wolfgang Heenes {Wolfgang Heenes Dblpeaxghfg}
+An Optimized ZGEMM Implementation for the Cell BE | Timo Schneider {Timo Schneider Dblpfcxfgjf}; Torsten Hoefler {Torsten Hoefler Dblpbgxdigj}; Simon Wunderlich {Simon Wunderlich Dblpegxdggc}; Torsten Mehlan {Torsten Mehlan Dblpgbxcdda}; Wolfgang Rehm {Wolfgang Rehm Dblpbdxdijh}
