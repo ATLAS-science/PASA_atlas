@@ -1,0 +1,86 @@
+# One row per programme item of PASA. Read by tools/import_items.py.
+year	kind	title	people	source
+2004	session	Papers		https://dl.gi.de/handle/20.500.12116/29355
+2004	paper	Quantum Computers and Their Simulation	Thomas Lippert#13/5159	https://dblp.org/rec/conf/arcs/Lippert04
+2004	paper	FPGA Implementation of Cellular Automata Compared to Software Implementation	Mathias Halbach#43/2627;Rolf Hoffmann#53/666;Patrick Röder#94/4328	https://dblp.org/rec/conf/arcs/HalbachHR04
+2004	paper	Modelling Cryptonite - On the Design of a Programmable High-Performance Crypto Processor	Rainer Buchty#51/6463	https://dblp.org/rec/conf/arcs/Buchty04
+2004	paper	Parallelism in a CRC Coprocessor	Andreas C. Döring#62/6062	https://dblp.org/rec/conf/arcs/Doring04
+2004	paper	A Distributed SAT Solver for Microcontroller	Tobias Schubert#81/2098-1;Bernd Becker#b/BerndBecker	https://dblp.org/rec/conf/arcs/SchubertB04
+2004	paper	Implementation and Evaluation of a Parallel-External Algorithm for Cycle Structure Computation on a PC-Cluster	Latifa Boursas#59/1817;Jörg Keller#k/JorgKeller1	https://dblp.org/rec/conf/arcs/BoursasK04
+2004	paper	VIA2SISCI - A New Library that Provides the VIA Semantics for SCI Connected Clusters	Torsten Mehlan#61/2330;Wolfgang Rehm#13/3897	https://dblp.org/rec/conf/arcs/MehlanR04
+2004	paper	Ibis: a Java-centric Programming Environment for Computational Grids	Henri E. Bal#b/HenriEBal	https://dblp.org/rec/conf/arcs/Bal04
+2004	paper	Distributed and Parallel Data Mining on the Grid	Tianchao Li#07/4483-1;Toni Bollinger#46/4446	https://dblp.org/rec/conf/arcs/LiB04
+2004	paper	File Sharing Using IP-Multicast	Kai Trojahner#41/2875;Peter Sobe#28/1249	https://dblp.org/rec/conf/arcs/TrojahnerS04
+2004	paper	A Comparison of Parallel Programming Models of Network Processors	Carsten Albrecht#38/5965;Rainer Hagenau#46/3140;Erik Maehle#57/4745;Andreas C. Döring#62/6062;Andreas Herkersdorf#62/5988	https://dblp.org/rec/conf/arcs/AlbrechtHMDH04
+2004	paper	Modelling of Parameters in Supercomputer Workloads	Baiyi Song#06/1412;Carsten Ernemann#62/5157;Ramin Yahyapour#05/3824	https://dblp.org/rec/conf/arcs/SongEY04
+2004	paper	On the Cache Access Behavior of OpenMP Applications	Jie Tao#06/2926-1;Wolfgang Karl#52/6717	https://dblp.org/rec/conf/arcs/TaoK04
+2006	session	Papers		https://dblp.org/db/conf/arcs/arcs2006w.html
+2006	paper	From Organic Computing to Reconfigurable Supercomputing	Reiner W. Hartenstein#h/RWHartenstein	https://dblp.org/rec/conf/arcs/Hartenstein06
+2006	paper	Digital On-Demand Computing Organism for Real-Time Systems	Jürgen Becker#b/JurgenBecker;Kurt Brändle#23/6116;Uwe Brinkschulte#05/3396;Jörg Henkel#h/JorgHenkel;Wolfgang Karl#52/6717;Thorsten Köster#51/5463;Michael Wenz#06/3239;Heinz Wörn#62/4312	https://dblp.org/rec/conf/arcs/BeckerBBHKKWW06
+2006	paper	Levels in Configurability for CRC Calculation	Andreas C. Döring#62/6062	https://dblp.org/rec/conf/arcs/Doring06
+2006	paper	Dynamically Reconfigurable CORDIC Coprocessor for Trigonometric	Francisco Fons#79/2340;Mariano Fons#07/1682;Enrique Cantó#90/4548;Mariano López-García#31/2419	https://dblp.org/rec/conf/arcs/FonsFCL06
+2006	paper	Large Event Traces in Parallel Performance Analysis	Felix Wolf#w/FelixWolf;Felix Freitag#35/3049;Bernd Mohr#m/BerndMohr;Shirley Moore#21/4661;Brian J. N. Wylie#w/BrianJNWylie	https://dblp.org/rec/conf/arcs/WolfFMMW06
+2006	paper	Software Shared Memory Communications with InfiniBand	Hubert Eichner#51/4346;Carsten Trinitis#45/1242;Tobias Klug#62/4783	https://dblp.org/rec/conf/arcs/EichnerTK06
+2006	paper	Using Condor Glide-Ins and Parrot to Move from Dedicated Ressources to the Grid	Stefano Belforte#67/6408;Matthew Norman#87/817;Subir Sarkar#45/4560;Igor Sfiligoi#44/1570;Douglas Thain#83/1871;Frank Würthwein#69/5000	https://dblp.org/rec/conf/arcs/BelforteNSSTW06
+2006	paper	Stack-oriented memory allocation using space filling curves for parallel PDE-solvers	Michael Bader#14/1333;Miriam Mehl#09/3785;Christoph Zenger#86/1459-1	https://dblp.org/rec/conf/arcs/BaderMZ06
+2006	paper	ORCAN: A platform for complex parallel simulation software	Jan Treibig#163/2189;Silke Berler#68/6116;Ulrich Rüde#75/2928	https://dblp.org/rec/conf/arcs/TreibigBR06
+2006	paper	A simple parallel algorithm for the stepwise approximate computation of Voronoi diagrams of line segments	Christof Meigen#26/3668;Jörg Keller#k/JorgKeller1	https://dblp.org/rec/conf/arcs/MeigenK06
+2006	paper	Load balancing of irregular parallel divide-and-conquer algorithms in group-SPMD programming environments	Mattias V. Eriksson#49/2358;Christoph W. Keßler#k/ChristophWKessler;Mikhail Chalabine#24/2556	https://dblp.org/rec/conf/arcs/ErikssonKC06
+2006	paper	Minimising the Hardware Resources for a Cellular Automaton with Moving Creatures	Mathias Halbach#43/2627;Rolf Hoffmann#53/666	https://dblp.org/rec/conf/arcs/HalbachH06
+2006	paper	A Single Issue DSP based Multi-standard Media Processor for Mobile Platforms	Di Wu#52/328-3;Tiejun Hu#57/3837;Dake Liu#98/4851	https://dblp.org/rec/conf/arcs/WuHL06
+2006	paper	Adding Low-Cost Hardware Barrier Support to Small Commodity Clusters	Torsten Hoefler#16/3869;Torsten Mehlan#61/2330;Frank Mietke#66/3708;Wolfgang Rehm#13/3897	https://dblp.org/rec/conf/arcs/HoeflerMMR06
+2006	paper	Performance Evaluation of Adaptive Caching Schemes	Jie Tao#06/2926-1;Wolfgang Karl#52/6717	https://dblp.org/rec/conf/arcs/TaoK06
+2008	session	Organizers		https://dblp.org/db/conf/arcs/pasa2008.html
+2008	talk	Organizing committee	Wolfgang E. Nagel [organizer]#66/4013;Rolf Hoffmann [organizer]#53/666	https://dblp.org/db/conf/arcs/pasa2008.html
+2008	session	Invited talk		https://dblp.org/db/conf/arcs/pasa2008.html
+2008	invited	Towards PetaFlops Computing with IBM Blue Gene	Norbert Attig#06/4736;Friedel Hossfeld#22/998	https://dblp.org/rec/conf/arcs/AttigH08
+2008	session	GRID and Parallel Computing		https://dblp.org/db/conf/arcs/pasa2008.html
+2008	paper	Specifying and Processing Co-Reservations in the Grid	Thomas Röblitz#73/1321	https://dblp.org/rec/conf/arcs/Roblitz08
+2008	paper	Grid Virtualization Engine: Providing Virtual Resources for Grid Infrastructure	Emeric Kwemou#28/4173;Lizhe Wang#w/LizheWang;Jie Tao#06/2926-1;Marcel Kunze#31/5236;David Kramer#50/6135;Wolfgang Karl#52/6717	https://dblp.org/rec/conf/arcs/KwemouWTKKK08
+2008	paper	High Performance Multigrid on Current Large Scale Parallel Computers	Tobias Gradl#21/7041;Ulrich Rüde#75/2928	https://dblp.org/rec/conf/arcs/GradlR08
+2008	session	Parallel Computing Systems		https://dblp.org/db/conf/arcs/pasa2008.html
+2008	paper	SDVMR: A Scalable Firmware for FPGA-based Multi-Core Systems-on-Chip	Andreas Hofmann#38/1;Klaus Waldschmidt#28/1016	https://dblp.org/rec/conf/arcs/HofmannW08
+2008	paper	Adaptive Cache Infrastructure: Supporting Dynamic Program Changes following Dynamic Program Behavior	Fabian Nowak#43/6950;Rainer Buchty#51/6463;Wolfgang Karl#52/6717	https://dblp.org/rec/conf/arcs/NowakBK08
+2008	paper	A Generic Tool Supporting Cache Designs and Optimisation on Shared Memory Systems	Martin Schindewolf#27/6197;Jie Tao#06/2926-1;Wolfgang Karl#52/6717;Marcelo Cintra#73/5470	https://dblp.org/rec/conf/arcs/SchindewolfTKC08
+2008	session	Computation in Parallel		https://dblp.org/db/conf/arcs/pasa2008.html
+2008	paper	Parallel Derivative Computation using ADOL-C	Andreas Kowarz#73/4806;Andrea Walther#70/592	https://dblp.org/rec/conf/arcs/KowarzW08
+2008	paper	How Efficient are Creatures with Time-shuffled Behaviors?	Patrick Ediger#67/6270;Rolf Hoffmann#53/666;Mathias Halbach#43/2627	https://dblp.org/rec/conf/arcs/EdigerHH08
+2008	session	Applications for the Cell Broadband Engine		https://dblp.org/db/conf/arcs/pasa2008.html
+2008	paper	Hybrid Parallel Sort on the Cell Processor	Jörg Keller#k/JorgKeller1;Christoph W. Kessler#k/ChristophWKessler;Kalle König#35/5264;Wolfgang Heenes#40/6756	https://dblp.org/rec/conf/arcs/KellerKKH08
+2008	paper	An Optimized ZGEMM Implementation for the Cell BE	Timo Schneider#52/5695;Torsten Hoefler#16/3869;Simon Wunderlich#46/3662;Torsten Mehlan#61/2330;Wolfgang Rehm#13/3897	https://dblp.org/rec/conf/arcs/SchneiderHWMR08
+2012	session	Organizers		https://dblp.org/db/conf/arcs/arcs2012w.html
+2012	talk	Organizing committee	Jörg Keller [organizer]#k/JorgKeller1;Rolf Wanka [organizer]#w/RolfWanka	https://dblp.org/db/conf/arcs/arcs2012w.html
+2012	session	Papers		https://dblp.org/db/conf/arcs/arcs2012w.html
+2012	paper	Resilient data encoding for fault-prone signal transmission in parallelized signed-digit based arithmetic	David Neuhäuser#94/11004;Eberhard Zehendner#z/EZehendner	https://dblp.org/rec/conf/arcs/NeuhauserZ11a
+2012	paper	Parallel coding for storage systems - An OpenMP and OpenCL capable framework	Peter Sobe#28/1249	https://dblp.org/rec/conf/arcs/Sobe11
+2012	paper	Parallelization Strategies to Speed-Up Computations for Terrain Analysis on Multi-Core Processors	Steffen Schiele#37/11004;Holger Blaar#98/6933;Detlef Thürkow#47/11004;Markus Möller#42/3615;Matthias Müller-Hannemann#37/5076	https://dblp.org/rec/conf/arcs/SchieleBTMM11
+2012	paper	A Speed-Up Study for a Parallelized White Light Interferometry Preprocessing Algorithm on a Virtual Embedded Multiprocessor System	Dominik Schoenwetter#166/4978;Max Schneider#13/7505;Dietmar Fey#09/4727	https://dblp.org/rec/conf/arcs/SchoenwetterSF11
+2012	paper	Achieving scalability for job centric monitoring in a distributed infrastructure	Marcus Hilbrich#51/10503;Ralph Müller-Pfefferkorn#23/2250	https://dblp.org/rec/conf/arcs/HilbrichM11
+2012	paper	I/O-efficient approximation of graph diameters by parallel cluster growing - a first experimental study	Deepak Ajwani#24/2712;Andreas Beckmann#03/5407;Ulrich Meyer#m/UlrichMeyer-1;David Veith#33/11004	https://dblp.org/rec/conf/arcs/AjwaniBMV11
+2012	paper	The Spectral Relation between the Cube-Connected Cycles and the Shuffle-Exchange Network	Christian Riess#21/8108;Volker Strehl#97/629;Rolf Wanka#w/RolfWanka	https://dblp.org/rec/conf/arcs/RiessSW11
+2012	paper	Flexible Scheduling and Thread Allocation for Synchronous Parallel Tasks	Christoph W. Kessler#k/ChristophWKessler;Erik Hansson#87/9995	https://dblp.org/rec/conf/arcs/KesslerH11
+2014	session	Papers		https://ieeexplore.ieee.org/xpl/conhome/6775070/proceeding
+2014	paper	Hybrid parallelization of a seeded region growing segmentation of brain images for a GPU cluster	Anna M. Westhoff#143/4874	https://dblp.org/rec/conf/arcs/Westhoff14
+2014	paper	Performance Engineering for a Medical Imaging Application on the Intel Xeon Phi Accelerator	Johannes Hofmann#117/8851-1;Jan Treibig#163/2189;Georg Hager#83/6202;Gerhard Wellein#00/3710	https://dblp.org/rec/conf/arcs/HofmannTHW14
+2014	paper	PBA2CUDA - A Framework for Parallelizing Population Based Algorithms Using CUDA	Ioannis Zgeras#82/8725;Jürgen Brehm#55/5732;Michael Knoppik#143/4818	https://dblp.org/rec/conf/arcs/ZgerasBK14
+2014	paper	A Quantitative Comparison of PRAM based Emulated Shared Memory Architectures to Current Multicore CPUs and GPUs	Erik Hansson#87/9995;Erik Alnervik#143/4860;Christoph W. Keßler#k/ChristophWKessler;Martti Forsell#31/2296	https://dblp.org/rec/conf/arcs/HanssonAKF14
+2014	paper	Evaluation of Adaptive Memory Management Techniques on the Tilera TILE-Gx Platform	Tobias Fleig#143/4844;Oliver Mattes#30/6664;Wolfgang Karl#52/6717	https://dblp.org/rec/conf/arcs/FleigMK14
+2014	paper	ScaFES: An Open-Source Framework for Explicit Solvers Combining High-Scalability with User-Friendliness	Martin Flehmig#143/4865;Kim Feldhoff#77/11144;Ulf Markwardt#79/9374	https://dblp.org/rec/conf/arcs/FlehmigFM14
+2014	paper	A Perfomance Study of Parallel Cauchy Reed/Solomon Coding	Peter Sobe#28/1249;Peter Schumann#143/4845	https://dblp.org/rec/conf/arcs/SobeS14
+2014	paper	A comparison of CUDA and OpenACC: Accelerating the Tsunami Simulation EasyWave	Steffen Christgau#45/10102;Johannes Spazier#73/8769;Bettina Schnor#15/4295;Martin Hammitzsch#93/11482;Andrey Y. Babeyko#143/4846;Joachim Waechter#143/4820	https://dblp.org/rec/conf/arcs/ChristgauSSHBW14
+2014	paper	An Architecture Framework for Porting Applications to FPGAs	Fabian Nowak#43/6950;Michael Bromberger#134/2985;Wolfgang Karl#52/6717	https://dblp.org/rec/conf/arcs/NowakBK14
+2014	paper	Experimental Generation of Configurable Circuits for Rotationally Symmetric Functions	Andreas C. Döring#62/6062	https://dblp.org/rec/conf/arcs/Doering14
+2014	paper	Evaluating the Energy Efficiency of Reconfigurable Computing Toward Heterogeneous Multi-Core Computing	Fabian Nowak#43/6950	https://dblp.org/rec/conf/arcs/Nowak14
+2016	session	Papers		https://www.vde-verlag.de/proceedings-de/564157011.html
+2016	paper	Synchronization of One-Sided MPI Communication on a Non-Cache Coherent Many-Core System	Steffen Christgau#45/10102;Bettina Schnor#15/4295	https://www.vde-verlag.de/proceedings-de/564157011.html
+2016	paper	Simulation based Analysis of Memory Access Conflicts for Heterogeneous Multi-Core Platforms	Jens Brandenburg#00/9350;Benno Stabernack#27/2776	https://www.vde-verlag.de/proceedings-de/564157011.html
+2016	paper	Embedded Parallel Computing Accelerators for Smart Control Units of Frequency Converters	Steffen Vaas#175/4629;Marc Reichenbach#49/7217;Johannes Hofmann#117/8851-1;Thomas Stadelmayer#291/7367;Dietmar Fey#09/4727	https://www.vde-verlag.de/proceedings-de/564157011.html
+2018	session	Organizers		https://www.cs12.tf.fau.de/conf/pasa2018
+2018	talk	Organizing committee	Wolfgang Karl [organizer]#52/6717;Rolf Wanka [organizer]#w/RolfWanka	https://www.cs12.tf.fau.de/conf/pasa2018
+2018	session	Papers		https://www.cs12.tf.fau.de/conf/pasa2018
+2018	paper	Towards Automatic Compiler-assisted Performance and Energy Modeling for Message Passing Parallel Programs	Philipp Gschwandtner#58/5994;Alexander Hirsch#242/5048;Shajulin Benedict#11/4274;Thomas Fahringer#31/5444	https://www.cs12.tf.fau.de/conf/pasa2018
+2018	paper	Tracing of Multi-Threaded Java Applications in Score-P Using Bytecode Instrumentation	Jan Frenzel#222/8369;Kim Feldhoff#77/11144;René Jäkel#81/10503;Ralph Müller-Pfefferkorn#23/2250	https://www.cs12.tf.fau.de/conf/pasa2018
+2018	paper	A Target Platform Description Language for Parallel Code Generation	Christian Schmitt#67/4559;Frank Hannig#94/1143;Jürgen Teich#t/JurgenTeich	https://www.cs12.tf.fau.de/conf/pasa2018
+2018	paper	Mapped Taskgraphs as a Tool for Optimization in Static Taskgraph Scheduling	Jörg Keller#k/JorgKeller1;Patrick Eitschberger#137/2905	https://www.cs12.tf.fau.de/conf/pasa2018
+2018	paper	Evaluation of Dynamic Task Scheduling Algorithms in a Runtime System for Heterogeneous Architectures	Thomas Becker#66/2260-8;Pablo Busse#;Tobias Schuele#s/TobiasSchule	https://www.cs12.tf.fau.de/conf/pasa2018
+2018	paper	Parallel Exploration of an Unknown Random Forest	Jörg Keller#k/JorgKeller1;Patrick Eitschberger#137/2905	https://www.cs12.tf.fau.de/conf/pasa2018

@@ -1,0 +1,7 @@
+# PASA 2016 (12th PASA), held with ARCS 2016
+# source: https://www.vde-verlag.de/proceedings-de/564157011.html (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Synchronization of One-Sided MPI Communication on a Non-Cache Coherent Many-Core System | Steffen Christgau {Steffen Christgau Dblpefxbabac}; Bettina Schnor {Bettina Schnor Dblpbfxecjf}
+Simulation based Analysis of Memory Access Conflicts for Heterogeneous Multi-Core Platforms | Jens Brandenburg {Jens Brandenburg Dblpaaxjdfa}; Benno Stabernack {Benno Stabernack Dblpchxchhg}
+Embedded Parallel Computing Accelerators for Smart Control Units of Frequency Converters | Steffen Vaas {Steffen Vaas Dblpbhfxegcj}; Marc Reichenbach {Marc Reichenbach Dblpejxhcbh}; Johannes Hofmann {Johannes Hofmann Dblpbbhxiifbyb}; Thomas Stadelmayer {Thomas Stadelmayer Dblpcjbxhdgh}; Dietmar Fey {Dietmar Fey Dblpajxehch}

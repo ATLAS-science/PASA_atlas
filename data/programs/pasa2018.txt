@@ -1,0 +1,12 @@
+# PASA 2018 (13th PASA), held with ARCS 2018
+# source: https://www.cs12.tf.fau.de/conf/pasa2018 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Organizers | 
+@talk Organizing committee | Wolfgang Karl {Wolfgang Karl Dblpfcxghbh} [organizer]; Rolf Wanka {Rolf Wanka Dblpwxrolfwanka} [organizer]
+@session Papers | 
+Towards Automatic Compiler-assisted Performance and Energy Modeling for Message Passing Parallel Programs | Philipp Gschwandtner {Philipp Gschwandtner Dblpfixfjje}; Alexander Hirsch {Alexander Hirsch Dblpcecxfaei}; Shajulin Benedict {Shajulin Benedict Dblpbbxeche}; Thomas Fahringer {Thomas Fahringer Dblpdbxfeee}
+Tracing of Multi-Threaded Java Applications in Score-P Using Bytecode Instrumentation | Jan Frenzel {Jan Frenzel Dblpcccxidgj}; Kim Feldhoff {Kim Feldhoff Dblphhxbbbee}; René Jäkel {René Jäkel Dblpibxbafad}; Ralph Müller-Pfefferkorn {Ralph Müller-Pfefferkorn Dblpcdxccfa}
+A Target Platform Description Language for Parallel Code Generation | Christian Schmitt {Christian Schmitt Dblpghxeffj}; Frank Hannig {Frank Hannig Dblpjexbbed}; Jürgen Teich {Jürgen Teich Dblptxjurgenteich}
+Mapped Taskgraphs as a Tool for Optimization in Static Taskgraph Scheduling | Jörg Keller {Jörg Keller Dblpkxjorgkellerb}; Patrick Eitschberger {Patrick Eitschberger Dblpbdhxcjaf}
+Evaluation of Dynamic Task Scheduling Algorithms in a Runtime System for Heterogeneous Architectures | Thomas Becker {Thomas Becker Dblpggxccgayi}; Pablo Busse; Tobias Schuele {Tobias Schuele Dblpsxtobiasschule}
+Parallel Exploration of an Unknown Random Forest | Jörg Keller {Jörg Keller Dblpkxjorgkellerb}; Patrick Eitschberger {Patrick Eitschberger Dblpbdhxcjaf}

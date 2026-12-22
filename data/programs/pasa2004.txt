@@ -1,0 +1,17 @@
+# PASA 2004 (7th PASA), held with ARCS 2004
+# source: https://dl.gi.de/handle/20.500.12116/29355; https://dblp.org/rec/conf/arcs/Lippert04; https://dblp.org/rec/conf/arcs/HalbachHR04; https://dblp.org/rec/conf/arcs/Buchty04; https://dblp.org/rec/conf/arcs/Doring04; https://dblp.org/rec/conf/arcs/SchubertB04; https://dblp.org/rec/conf/arcs/BoursasK04; https://dblp.org/rec/conf/arcs/MehlanR04; https://dblp.org/rec/conf/arcs/Bal04; https://dblp.org/rec/conf/arcs/LiB04; https://dblp.org/rec/conf/arcs/TrojahnerS04; https://dblp.org/rec/conf/arcs/AlbrechtHMDH04; https://dblp.org/rec/conf/arcs/SongEY04; https://dblp.org/rec/conf/arcs/TaoK04 (read 2026-12-22)
+# Made by tools/import_items.py from data/sources/items.tsv; dblp ids: dblp XML dump of 2026-12-21.
+@session Papers | 
+Quantum Computers and Their Simulation | Thomas Lippert {Thomas Lippert Dblpbdxfbfj}
+FPGA Implementation of Cellular Automata Compared to Software Implementation | Mathias Halbach {Mathias Halbach Dblpedxcgch}; Rolf Hoffmann {Rolf Hoffmann Dblpfdxggg}; Patrick Röder {Patrick Röder Dblpjexedci}
+Modelling Cryptonite - On the Design of a Programmable High-Performance Crypto Processor | Rainer Buchty {Rainer Buchty Dblpfbxgegd}
+Parallelism in a CRC Coprocessor | Andreas C. Döring {Andreas C. Döring Dblpgcxgagc}
+A Distributed SAT Solver for Microcontroller | Tobias Schubert {Tobias Schubert Dblpibxcajiyb}; Bernd Becker {Bernd Becker Dblpbxberndbecker}
+Implementation and Evaluation of a Parallel-External Algorithm for Cycle Structure Computation on a PC-Cluster | Latifa Boursas {Latifa Boursas Dblpfjxbibh}; Jörg Keller {Jörg Keller Dblpkxjorgkellerb}
+VIA2SISCI - A New Library that Provides the VIA Semantics for SCI Connected Clusters | Torsten Mehlan {Torsten Mehlan Dblpgbxcdda}; Wolfgang Rehm {Wolfgang Rehm Dblpbdxdijh}
+Ibis: a Java-centric Programming Environment for Computational Grids | Henri E. Bal {Henri E. Bal Dblpbxhenriebal}
+Distributed and Parallel Data Mining on the Grid | Tianchao Li {Tianchao Li Dblpahxeeidyb}; Toni Bollinger {Toni Bollinger Dblpegxeeeg}
+File Sharing Using IP-Multicast | Kai Trojahner {Kai Trojahner Dblpebxcihf}; Peter Sobe {Peter Sobe Dblpcixbcej}
+A Comparison of Parallel Programming Models of Network Processors | Carsten Albrecht {Carsten Albrecht Dblpdixfjgf}; Rainer Hagenau {Rainer Hagenau Dblpegxdbea}; Erik Maehle {Erik Maehle Dblpfhxehef}; Andreas C. Döring {Andreas C. Döring Dblpgcxgagc}; Andreas Herkersdorf {Andreas Herkersdorf Dblpgcxfjii}
+Modelling of Parameters in Supercomputer Workloads | Baiyi Song {Baiyi Song Dblpagxbebc}; Carsten Ernemann {Carsten Ernemann Dblpgcxfbfh}; Ramin Yahyapour {Ramin Yahyapour Dblpafxdice}
+On the Cache Access Behavior of OpenMP Applications | Jie Tao {Jie Tao Dblpagxcjcgyb}; Wolfgang Karl {Wolfgang Karl Dblpfcxghbh}

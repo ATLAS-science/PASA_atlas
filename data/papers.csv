@@ -1,0 +1,85 @@
+edition,year,kind,title,people,session,track,programme
+1,2004,session,Papers,,,,pasa2004.txt
+1,2004,paper,Quantum Computers and Their Simulation,Thomas Lippert,Papers,,pasa2004.txt
+1,2004,paper,FPGA Implementation of Cellular Automata Compared to Software Implementation,Mathias Halbach; Rolf Hoffmann; Patrick Röder,Papers,,pasa2004.txt
+1,2004,paper,Modelling Cryptonite - On the Design of a Programmable High-Performance Crypto Processor,Rainer Buchty,Papers,,pasa2004.txt
+1,2004,paper,Parallelism in a CRC Coprocessor,Andreas C. Döring,Papers,,pasa2004.txt
+1,2004,paper,A Distributed SAT Solver for Microcontroller,Tobias Schubert; Bernd Becker,Papers,,pasa2004.txt
+1,2004,paper,Implementation and Evaluation of a Parallel-External Algorithm for Cycle Structure Computation on a PC-Cluster,Latifa Boursas; Jörg Keller,Papers,,pasa2004.txt
+1,2004,paper,VIA2SISCI - A New Library that Provides the VIA Semantics for SCI Connected Clusters,Torsten Mehlan; Wolfgang Rehm,Papers,,pasa2004.txt
+1,2004,paper,Ibis: a Java-centric Programming Environment for Computational Grids,Henri E. Bal,Papers,,pasa2004.txt
+1,2004,paper,Distributed and Parallel Data Mining on the Grid,Tianchao Li; Toni Bollinger,Papers,,pasa2004.txt
+1,2004,paper,File Sharing Using IP-Multicast,Kai Trojahner; Peter Sobe,Papers,,pasa2004.txt
+1,2004,paper,A Comparison of Parallel Programming Models of Network Processors,Carsten Albrecht; Rainer Hagenau; Erik Maehle; Andreas C. Döring; Andreas Herkersdorf,Papers,,pasa2004.txt
+1,2004,paper,Modelling of Parameters in Supercomputer Workloads,Baiyi Song; Carsten Ernemann; Ramin Yahyapour,Papers,,pasa2004.txt
+1,2004,paper,On the Cache Access Behavior of OpenMP Applications,Jie Tao; Wolfgang Karl,Papers,,pasa2004.txt
+2,2006,session,Papers,,,,pasa2006.txt
+2,2006,paper,From Organic Computing to Reconfigurable Supercomputing,Reiner W. Hartenstein,Papers,,pasa2006.txt
+2,2006,paper,Digital On-Demand Computing Organism for Real-Time Systems,Jürgen Becker; Kurt Brändle; Uwe Brinkschulte; Jörg Henkel; Wolfgang Karl; Thorsten Köster; Michael Wenz; Heinz Wörn,Papers,,pasa2006.txt
+2,2006,paper,Levels in Configurability for CRC Calculation,Andreas C. Döring,Papers,,pasa2006.txt
+2,2006,paper,Dynamically Reconfigurable CORDIC Coprocessor for Trigonometric,Francisco Fons; Mariano Fons; Enrique Cantó; Mariano López-García,Papers,,pasa2006.txt
+2,2006,paper,Large Event Traces in Parallel Performance Analysis,Felix Wolf; Felix Freitag; Bernd Mohr; Shirley Moore; Brian J. N. Wylie,Papers,,pasa2006.txt
+2,2006,paper,Software Shared Memory Communications with InfiniBand,Hubert Eichner; Carsten Trinitis; Tobias Klug,Papers,,pasa2006.txt
+2,2006,paper,Using Condor Glide-Ins and Parrot to Move from Dedicated Ressources to the Grid,Stefano Belforte; Matthew Norman; Subir Sarkar; Igor Sfiligoi; Douglas Thain; Frank Würthwein,Papers,,pasa2006.txt
+2,2006,paper,Stack-oriented memory allocation using space filling curves for parallel PDE-solvers,Michael Bader; Miriam Mehl; Christoph Zenger,Papers,,pasa2006.txt
+2,2006,paper,ORCAN: A platform for complex parallel simulation software,Jan Treibig; Silke Berler; Ulrich Rüde,Papers,,pasa2006.txt
+2,2006,paper,A simple parallel algorithm for the stepwise approximate computation of Voronoi diagrams of line segments,Christof Meigen; Jörg Keller,Papers,,pasa2006.txt
+2,2006,paper,Load balancing of irregular parallel divide-and-conquer algorithms in group-SPMD programming environments,Mattias V. Eriksson; Christoph W. Kessler; Mikhail Chalabine,Papers,,pasa2006.txt
+2,2006,paper,Minimising the Hardware Resources for a Cellular Automaton with Moving Creatures,Mathias Halbach; Rolf Hoffmann,Papers,,pasa2006.txt
+2,2006,paper,A Single Issue DSP based Multi-standard Media Processor for Mobile Platforms,Di Wu; Tiejun Hu; Dake Liu,Papers,,pasa2006.txt
+2,2006,paper,Adding Low-Cost Hardware Barrier Support to Small Commodity Clusters,Torsten Hoefler; Torsten Mehlan; Frank Mietke; Wolfgang Rehm,Papers,,pasa2006.txt
+2,2006,paper,Performance Evaluation of Adaptive Caching Schemes,Jie Tao; Wolfgang Karl,Papers,,pasa2006.txt
+3,2008,session,Organizers,,,,pasa2008.txt
+3,2008,talk,Organizing committee,Wolfgang E. Nagel (organizer); Rolf Hoffmann (organizer),Organizers,,pasa2008.txt
+3,2008,session,Invited talk,,,,pasa2008.txt
+3,2008,invited,Towards PetaFlops Computing with IBM Blue Gene,Norbert Attig; Friedel Hossfeld,Invited talk,,pasa2008.txt
+3,2008,session,GRID and Parallel Computing,,,,pasa2008.txt
+3,2008,paper,Specifying and Processing Co-Reservations in the Grid,Thomas Röblitz,GRID and Parallel Computing,,pasa2008.txt
+3,2008,paper,Grid Virtualization Engine: Providing Virtual Resources for Grid Infrastructure,Emeric Kwemou; Lizhe Wang; Jie Tao; Marcel Kunze; David Kramer; Wolfgang Karl,GRID and Parallel Computing,,pasa2008.txt
+3,2008,paper,High Performance Multigrid on Current Large Scale Parallel Computers,Tobias Gradl; Ulrich Rüde,GRID and Parallel Computing,,pasa2008.txt
+3,2008,session,Parallel Computing Systems,,,,pasa2008.txt
+3,2008,paper,SDVMR: A Scalable Firmware for FPGA-based Multi-Core Systems-on-Chip,Andreas Hofmann; Klaus Waldschmidt,Parallel Computing Systems,,pasa2008.txt
+3,2008,paper,Adaptive Cache Infrastructure: Supporting Dynamic Program Changes following Dynamic Program Behavior,Fabian Nowak; Rainer Buchty; Wolfgang Karl,Parallel Computing Systems,,pasa2008.txt
+3,2008,paper,A Generic Tool Supporting Cache Designs and Optimisation on Shared Memory Systems,Martin Schindewolf; Jie Tao; Wolfgang Karl; Marcelo Cintra,Parallel Computing Systems,,pasa2008.txt
+3,2008,session,Computation in Parallel,,,,pasa2008.txt
+3,2008,paper,Parallel Derivative Computation using ADOL-C,Andreas Kowarz; Andrea Walther,Computation in Parallel,,pasa2008.txt
+3,2008,paper,How Efficient are Creatures with Time-shuffled Behaviors?,Patrick Ediger; Rolf Hoffmann; Mathias Halbach,Computation in Parallel,,pasa2008.txt
+3,2008,session,Applications for the Cell Broadband Engine,,,,pasa2008.txt
+3,2008,paper,Hybrid Parallel Sort on the Cell Processor,Jörg Keller; Christoph W. Kessler; Kalle König; Wolfgang Heenes,Applications for the Cell Broadband Engine,,pasa2008.txt
+3,2008,paper,An Optimized ZGEMM Implementation for the Cell BE,Timo Schneider; Torsten Hoefler; Simon Wunderlich; Torsten Mehlan; Wolfgang Rehm,Applications for the Cell Broadband Engine,,pasa2008.txt
+4,2012,session,Organizers,,,,pasa2012.txt
+4,2012,talk,Organizing committee,Jörg Keller (organizer); Rolf Wanka (organizer),Organizers,,pasa2012.txt
+4,2012,session,Papers,,,,pasa2012.txt
+4,2012,paper,Resilient data encoding for fault-prone signal transmission in parallelized signed-digit based arithmetic,David Neuhäuser; Eberhard Zehendner,Papers,,pasa2012.txt
+4,2012,paper,Parallel coding for storage systems - An OpenMP and OpenCL capable framework,Peter Sobe,Papers,,pasa2012.txt
+4,2012,paper,Parallelization Strategies to Speed-Up Computations for Terrain Analysis on Multi-Core Processors,Steffen Schiele; Holger Blaar; Detlef Thürkow; Markus Möller; Matthias Müller-Hannemann,Papers,,pasa2012.txt
+4,2012,paper,A Speed-Up Study for a Parallelized White Light Interferometry Preprocessing Algorithm on a Virtual Embedded Multiprocessor System,Dominik Schoenwetter; Max Schneider; Dietmar Fey,Papers,,pasa2012.txt
+4,2012,paper,Achieving scalability for job centric monitoring in a distributed infrastructure,Marcus Hilbrich; Ralph Müller-Pfefferkorn,Papers,,pasa2012.txt
+4,2012,paper,I/O-efficient approximation of graph diameters by parallel cluster growing - a first experimental study,Deepak Ajwani; Andreas Beckmann; Ulrich Meyer; David Veith,Papers,,pasa2012.txt
+4,2012,paper,The Spectral Relation between the Cube-Connected Cycles and the Shuffle-Exchange Network,Christian Riess; Volker Strehl; Rolf Wanka,Papers,,pasa2012.txt
+4,2012,paper,Flexible Scheduling and Thread Allocation for Synchronous Parallel Tasks,Christoph W. Kessler; Erik Hansson,Papers,,pasa2012.txt
+5,2014,session,Papers,,,,pasa2014.txt
+5,2014,paper,Hybrid parallelization of a seeded region growing segmentation of brain images for a GPU cluster,Anna M. Westhoff,Papers,,pasa2014.txt
+5,2014,paper,Performance Engineering for a Medical Imaging Application on the Intel Xeon Phi Accelerator,Johannes Hofmann; Jan Treibig; Georg Hager; Gerhard Wellein,Papers,,pasa2014.txt
+5,2014,paper,PBA2CUDA - A Framework for Parallelizing Population Based Algorithms Using CUDA,Ioannis Zgeras; Jürgen Brehm; Michael Knoppik,Papers,,pasa2014.txt
+5,2014,paper,A Quantitative Comparison of PRAM based Emulated Shared Memory Architectures to Current Multicore CPUs and GPUs,Erik Hansson; Erik Alnervik; Christoph W. Kessler; Martti Forsell,Papers,,pasa2014.txt
+5,2014,paper,Evaluation of Adaptive Memory Management Techniques on the Tilera TILE-Gx Platform,Tobias Fleig; Oliver Mattes; Wolfgang Karl,Papers,,pasa2014.txt
+5,2014,paper,ScaFES: An Open-Source Framework for Explicit Solvers Combining High-Scalability with User-Friendliness,Martin Flehmig; Kim Feldhoff; Ulf Markwardt,Papers,,pasa2014.txt
+5,2014,paper,A Perfomance Study of Parallel Cauchy Reed/Solomon Coding,Peter Sobe; Peter Schumann,Papers,,pasa2014.txt
+5,2014,paper,A comparison of CUDA and OpenACC: Accelerating the Tsunami Simulation EasyWave,Steffen Christgau; Johannes Spazier; Bettina Schnor; Martin Hammitzsch; Andrey Y. Babeyko; Joachim Waechter,Papers,,pasa2014.txt
+5,2014,paper,An Architecture Framework for Porting Applications to FPGAs,Fabian Nowak; Michael Bromberger; Wolfgang Karl,Papers,,pasa2014.txt
+5,2014,paper,Experimental Generation of Configurable Circuits for Rotationally Symmetric Functions,Andreas C. Döring,Papers,,pasa2014.txt
+5,2014,paper,Evaluating the Energy Efficiency of Reconfigurable Computing Toward Heterogeneous Multi-Core Computing,Fabian Nowak,Papers,,pasa2014.txt
+6,2016,session,Papers,,,,pasa2016.txt
+6,2016,paper,Synchronization of One-Sided MPI Communication on a Non-Cache Coherent Many-Core System,Steffen Christgau; Bettina Schnor,Papers,,pasa2016.txt
+6,2016,paper,Simulation based Analysis of Memory Access Conflicts for Heterogeneous Multi-Core Platforms,Jens Brandenburg; Benno Stabernack,Papers,,pasa2016.txt
+6,2016,paper,Embedded Parallel Computing Accelerators for Smart Control Units of Frequency Converters,Steffen Vaas; Marc Reichenbach; Johannes Hofmann; Thomas Stadelmayer; Dietmar Fey,Papers,,pasa2016.txt
+7,2018,session,Organizers,,,,pasa2018.txt
+7,2018,talk,Organizing committee,Wolfgang Karl (organizer); Rolf Wanka (organizer),Organizers,,pasa2018.txt
+7,2018,session,Papers,,,,pasa2018.txt
+7,2018,paper,Towards Automatic Compiler-assisted Performance and Energy Modeling for Message Passing Parallel Programs,Philipp Gschwandtner; Alexander Hirsch; Shajulin Benedict; Thomas Fahringer,Papers,,pasa2018.txt
+7,2018,paper,Tracing of Multi-Threaded Java Applications in Score-P Using Bytecode Instrumentation,Jan Frenzel; Kim Feldhoff; René Jäkel; Ralph Müller-Pfefferkorn,Papers,,pasa2018.txt
+7,2018,paper,A Target Platform Description Language for Parallel Code Generation,Christian Schmitt; Frank Hannig; Jürgen Teich,Papers,,pasa2018.txt
+7,2018,paper,Mapped Taskgraphs as a Tool for Optimization in Static Taskgraph Scheduling,Jörg Keller; Patrick Eitschberger,Papers,,pasa2018.txt
+7,2018,paper,Evaluation of Dynamic Task Scheduling Algorithms in a Runtime System for Heterogeneous Architectures,Thomas Becker; Pablo Busse; Tobias Schuele,Papers,,pasa2018.txt
+7,2018,paper,Parallel Exploration of an Unknown Random Forest,Jörg Keller; Patrick Eitschberger,Papers,,pasa2018.txt
